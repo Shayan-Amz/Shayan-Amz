@@ -158,6 +158,33 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 
 ---
 
+## 💼 Professional & Industry Experience
+
+### 💻 Computer Engineer & IT Specialist — **Khakab Sazeh Ghomes Co.**
+
+*Semnan, Iran · Mar 2025 – Present (Part-Time during B.Sc.; Full-Time since Sep 2026)*
+
+- Manage internal network infrastructure, hardware/software provisioning, and daily system administration across company operations.
+- Design and maintain relational databases and automated financial/engineering billing and project-scheduling workflows.
+
+### 🎮 Game Developer & Software Engineering Intern — **Sargarmi Sazan Aseman Omid (SinSin Studios)**
+
+*Semnan, Iran · Jul 2025 – Dec 2025 (Part-Time)*
+
+- **Reusable League & Progression Module:** Architected a decoupled, cross-title League & Competitive Ranking module in Unity (C#), supporting tiered divisions, seasonal leaderboards, promotion/relegation rules, and automated reward distribution.
+- **Cross-Title Development:** Contributed to live Android games through structured content pipelines, level serialization, gameplay state machines, and ECS-based gameplay systems; selected title-specific contributions are summarized below.
+- **UI & Performance Engineering:** Built responsive 2D UI layouts, custom Persian virtual keyboards, and zoom/pan grids in Unity uGUI/URP 2D with memory pooling for stable Android frame times.
+
+**Selected Game Contributions**
+
+| Game | Technical Contributions |
+| :--- | :--- |
+| [*Jadvalestan*](https://play.google.com/store/apps/details?id=ir.sinsin.CrossWord) (**500K+ downloads**) | Metadata schemas, level serialization, and weekly content-update pipelines. |
+| [*Tile Match*](https://play.google.com/store/apps/details?id=com.sinsin.tilematch) (**10,000+ levels**) | Content pipelines, multi-layer tile-occlusion, and 3-match tray logic. |
+| [*Ludo Club*](https://play.google.com/store/apps/details?id=com.sinsin.MenschClub) | Entitas ECS gameplay state machines, deterministic movement/capture rules, real-time synchronization, and offline heuristic AI. |
+
+---
+
 ## 🛠️ Technical Skills
 
 <p align="center">
@@ -188,32 +215,7 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 - 📝 **B.Sc. thesis:** *Design & Implementation of an Intelligent Real Estate Management System* (**19.50 / 20.00**, Advisor: Dr. Morteza Dorrigiv)
 - 📚 **Selected core coursework:** Programming Languages Design (`19.50`), Software Engineering (`19.25`), Operating Systems (`19.00`), Web Programming (`18.50`), Digital Systems Design (`18.38`), Linear Algebra (`18.00`), Data Structures & Algorithms (`17.50`), Compiler Design (`17.50`), Artificial Intelligence (`17.25`), Discrete Mathematics (`17.25`)
 
-## 💼 Professional & Industry Experience
 
-### 💻 Computer Engineer & IT Specialist — **Khakab Sazeh Ghomes Co.**
-
-*Semnan, Iran · Mar 2025 – Present (Part-Time during B.Sc.; Full-Time since Sep 2026)*
-
-- Manage internal network infrastructure, hardware/software provisioning, and daily system administration across company operations.
-- Design and maintain relational databases and automated financial/engineering billing and project-scheduling workflows.
-
-### 🎮 Game Developer & Software Engineering Intern — **Sargarmi Sazan Aseman Omid (SinSin Studios)**
-
-*Semnan, Iran · Jul 2025 – Dec 2025 (Part-Time)*
-
-- **Reusable League & Progression Module:** Architected a decoupled, cross-title League & Competitive Ranking module in Unity (C#), supporting tiered divisions, seasonal leaderboards, promotion/relegation rules, and automated reward distribution.
-- **Cross-Title Development:** Contributed to live Android games through structured content pipelines, level serialization, gameplay state machines, and ECS-based gameplay systems; selected title-specific contributions are summarized below.
-- **UI & Performance Engineering:** Built responsive 2D UI layouts, custom Persian virtual keyboards, and zoom/pan grids in Unity uGUI/URP 2D with memory pooling for stable Android frame times.
-
-**Selected Game Contributions**
-
-| Game | Technical Contributions |
-| :--- | :--- |
-| [*Jadvalestan*](https://play.google.com/store/apps/details?id=ir.sinsin.CrossWord) (**500K+ downloads**) | Metadata schemas, level serialization, and weekly content-update pipelines. |
-| [*Tile Match*](https://play.google.com/store/apps/details?id=com.sinsin.tilematch) (**10,000+ levels**) | Content pipelines, multi-layer tile-occlusion, and 3-match tray logic. |
-| [*Ludo Club*](https://play.google.com/store/apps/details?id=com.sinsin.MenschClub) | Entitas ECS gameplay state machines, deterministic movement/capture rules, real-time synchronization, and offline heuristic AI. |
-
----
 
 <p align="center">
   <b>Thanks for visiting!</b><br />

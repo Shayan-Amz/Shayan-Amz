@@ -158,6 +158,17 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 
 ---
 
+## 🎓 Education
+
+**B.Sc. in Computer Engineering (Software Engineering Specialization)**  
+*Semnan University, Faculty of Electrical and Computer Engineering — Semnan, Iran* · **Sep 2022 – Sep 2026**
+
+- 📊 **Academic standing:** Last 2 Years GPA: **16.93 / 20.00** · Final Year GPA: **17.03 / 20.00**
+- 📝 **B.Sc. thesis:** *Design & Implementation of an Intelligent Real Estate Management System* (**19.50 / 20.00**, Advisor: Dr. Morteza Dorrigiv)
+- 📚 **Selected core coursework:** Programming Languages Design (`19.50`), Software Engineering (`19.25`), Operating Systems (`19.00`), Web Programming (`18.50`), Digital Systems Design (`18.38`), Linear Algebra (`18.00`), Data Structures & Algorithms (`17.50`), Compiler Design (`17.50`), Artificial Intelligence (`17.25`), Discrete Mathematics (`17.25`)
+
+---
+
 ## 💼 Professional & Industry Experience
 
 ### 💻 Computer Engineer & IT Specialist — **Khakab Sazeh Ghomes Co.**
@@ -206,14 +217,6 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 
 ---
 
-## 🎓 Education
-
-**B.Sc. in Computer Engineering (Software Engineering Specialization)**  
-*Semnan University, Faculty of Electrical and Computer Engineering — Semnan, Iran* · **Sep 2022 – Sep 2026**
-
-- 📊 **Academic standing:** Last 2 Years GPA: **16.93 / 20.00** · Final Year GPA: **17.03 / 20.00**
-- 📝 **B.Sc. thesis:** *Design & Implementation of an Intelligent Real Estate Management System* (**19.50 / 20.00**, Advisor: Dr. Morteza Dorrigiv)
-- 📚 **Selected core coursework:** Programming Languages Design (`19.50`), Software Engineering (`19.25`), Operating Systems (`19.00`), Web Programming (`18.50`), Digital Systems Design (`18.38`), Linear Algebra (`18.00`), Data Structures & Algorithms (`17.50`), Compiler Design (`17.50`), Artificial Intelligence (`17.25`), Discrete Mathematics (`17.25`)
 
 
 

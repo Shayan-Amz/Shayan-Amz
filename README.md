@@ -1,19 +1,42 @@
 <!-- ========================= HEADER ========================= -->
-<div align="center">
-
-# 👋 Shayan Amouzadeh
-
-### 🎓 B.Sc. Computer Engineering · 🔬 AI, ML & Reliable Systems · 🍁 Thesis-Based M.Sc. Applicant (Canada)
-
-<p>
-  <a href="https://shayan-amz.github.io"><img src="https://img.shields.io/badge/Portfolio-Visit-1F2937?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://orcid.org/0009-0002-5518-1729"><img src="https://img.shields.io/badge/ORCID-0009--0002--5518--1729-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://doi.org/10.5281/zenodo.24906251"><img src="https://img.shields.io/badge/Zenodo-Preprint_v4.1-024DAD?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo Preprint" /></a>
-  <a href="https://www.linkedin.com/in/shayan-amouzadeh"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="mailto:shayanamz.7687@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:1D4ED8&height=220&section=header&text=Shayan%20Amouzadeh&fontSize=42&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn"
+    alt="Shayan Amouzadeh — profile banner"
+    width="100%"
+  />
 </p>
 
-</div>
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1100&color=58A6FF&center=true&vCenter=true&width=760&lines=Computer+Engineering+Graduate;AI%2FML+%26+Trustworthy+Systems;Research-Oriented+Software+Engineer;Prospective+Thesis-Based+M.Sc.+Applicant+%7C+Canada"
+    alt="Computer Engineering | AI and ML | Reliable Systems"
+  />
+</p>
+
+<p align="center">
+  <a href="https://shayan-amz.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://orcid.org/0009-0002-5518-1729">
+    <img src="https://img.shields.io/badge/ORCID-0009--0002--5518--1729-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
+  </a>
+  <a href="https://doi.org/10.5281/zenodo.24906251">
+    <img src="https://img.shields.io/badge/Zenodo-Preprint-024DAD?style=for-the-badge&logo=zenodo&logoColor=white" alt="Zenodo Preprint" />
+  </a>
+  <a href="https://www.linkedin.com/in/shayan-amouzadeh">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:shayanamz.7687@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
+
+<p align="center">
+  <b>🎓 B.Sc. Computer Engineering</b> &nbsp; • &nbsp;
+  <b>🔬 AI, ML & Reliable Systems</b> &nbsp; • &nbsp;
+  <b>🇨🇦 Thesis-Based M.Sc. Applicant</b>
+</p>
 
 ---
 
@@ -31,7 +54,7 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🧠 Artificial Intelligence &amp; ML</h3>
+      <h3>🧠 Artificial Intelligence & ML</h3>
       <p>Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Natural Language Processing (NLP), Multimodal &amp; Medical AI, Deep Learning, and Explainable &amp; Trustworthy AI.</p>
       <p><b>Selected work:</b><br />
         <a href="https://github.com/Shayan-Amz/MedVision">MedVision</a> ·
@@ -40,7 +63,7 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>⚙️ Software Engineering &amp; Systems</h3>
+      <h3>⚙️ Software Engineering & Systems</h3>
       <p>Automated testing, formal and differential verification, high-performance deterministic computing, computer graphics, and secure web architectures.</p>
       <p><b>Selected work:</b><br />
         <a href="https://github.com/Shayan-Amz/Floating-Point-ALU">IEEE 754 FPU</a> ·
@@ -60,8 +83,12 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 **Amouzadeh, S. (2026).** *MedVision v4.1: A Single-GPU Modular Multimodal Clinical AI Suite for Thoracic Radiology Triage, Explainable Localization, and Audited Medical RAG.* Zenodo Preprint (v4.1).
 
 <p>
-  <a href="https://doi.org/10.5281/zenodo.24906251"><img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24906251-007EC6?style=flat-square&logo=zenodo&logoColor=white" alt="MedVision DOI" /></a>
-  <a href="https://github.com/Shayan-Amz/MedVision"><img src="https://img.shields.io/badge/Source_Code-MedVision-181717?style=flat-square&logo=github&logoColor=white" alt="MedVision source code" /></a>
+  <a href="https://doi.org/10.5281/zenodo.24906251">
+    <img src="https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24906251-007EC6?style=flat-square&logo=zenodo&logoColor=white" alt="MedVision DOI" />
+  </a>
+  <a href="https://github.com/Shayan-Amz/MedVision">
+    <img src="https://img.shields.io/badge/Source_Code-MedVision-181717?style=flat-square&logo=github&logoColor=white" alt="MedVision source code" />
+  </a>
 </p>
 
 ### 🏛️ Undergraduate Thesis — **19.50 / 20.00**
@@ -70,8 +97,12 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 *Advisor: Dr. Morteza Dorrigiv · Faculty of Electrical and Computer Engineering, Semnan University*
 
 <p>
-  <a href="https://amlak-e-man.ir"><img src="https://img.shields.io/badge/Live_Platform-amlak--e--man.ir-2EA043?style=flat-square&logo=googlechrome&logoColor=white" alt="Live platform" /></a>
-  <a href="https://github.com/Shayan-Amz/Real-Estate-File-Manager-Project"><img src="https://img.shields.io/badge/Source_Code-Amlak--e--Man-181717?style=flat-square&logo=github&logoColor=white" alt="Thesis source code" /></a>
+  <a href="https://amlak-e-man.ir">
+    <img src="https://img.shields.io/badge/Live_Platform-amlak--e--man.ir-2EA043?style=flat-square&logo=googlechrome&logoColor=white" alt="Live platform" />
+  </a>
+  <a href="https://github.com/Shayan-Amz/Real-Estate-File-Manager-Project">
+    <img src="https://img.shields.io/badge/Source_Code-Amlak--e--Man-181717?style=flat-square&logo=github&logoColor=white" alt="Thesis source code" />
+  </a>
 </p>
 
 ---
@@ -119,10 +150,10 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
   <summary><b>🧩 Additional Open-Source & Verification Projects</b></summary>
   <br />
 
-- 🏡 **[Deterministic Graphics Pipeline & CPU Software Rasterizer (`softgl`)](https://github.com/Shayan-Amz/OpenGL-Dream-Village)** · `C++17 / C99 / OpenGL` — Authored `softgl` (49 GL/GLUT entry points, 28 unit tests) with pixel-exact CI regression (`--max-diff-ppm 0` across 4 scenes); scene geometry attributed to [krishnodey/Dream-Village](https://github.com/krishnodey/Dream-Village).
-- 🧮 **[Exact-Optimal Fractional Knapsack & DP Benchmark Suite](https://github.com/Shayan-Amz/Fractional-Knapsack-Greedy)** · `C++17 / Python` — Verified `O(n log n)` greedy solver across **328,582 checks** (0 failures, 4-way CI; **1.86 ms** vs. **26.38 s** DP at *n* = 20,000).
-- 🏆 **[Full-Stack Stochastic World Cup Simulator & Analyzer](https://github.com/Shayan-Amz/World-Cup-Simulator-And-Analyzer)** · `JS / PHP 8 / MySQL / Docker` — Containerized 16-team tournament engine drawn from 178 rated national teams, evaluated via a **100,000-match Monte-Carlo study**.
-- 🏫 **[Unity 6 Reactive School Directory UI](https://github.com/Shayan-Amz/Unity-School-Directory-UI)** · `Unity 6 / C#` — Tabbed student/teacher directory with prefab-based list rendering, live reactive search, and LINQ sorting on uGUI + TextMeshPro.
+  - 🏡 **[Deterministic Graphics Pipeline & CPU Software Rasterizer (`softgl`)](https://github.com/Shayan-Amz/OpenGL-Dream-Village)** · `C++17 / C99 / OpenGL` — Authored `softgl` (49 GL/GLUT entry points, 28 unit tests) with pixel-exact CI regression (`--max-diff-ppm 0` across 4 scenes); scene geometry attributed to [krishnodey/Dream-Village](https://github.com/krishnodey/Dream-Village).
+  - 🧮 **[Exact-Optimal Fractional Knapsack & DP Benchmark Suite](https://github.com/Shayan-Amz/Fractional-Knapsack-Greedy)** · `C++17 / Python` — Verified `O(n log n)` greedy solver across **328,582 checks** (0 failures, 4-way CI; **1.86 ms** vs. **26.38 s** DP at *n* = 20,000).
+  - 🏆 **[Full-Stack Stochastic World Cup Simulator & Analyzer](https://github.com/Shayan-Amz/World-Cup-Simulator-And-Analyzer)** · `JS / PHP 8 / MySQL / Docker` — Containerized 16-team tournament engine drawn from 178 rated national teams, evaluated via a **100,000-match Monte-Carlo study**.
+  - 🏫 **[Unity 6 Reactive School Directory UI](https://github.com/Shayan-Amz/Unity-School-Directory-UI)** · `Unity 6 / C#` — Tabbed student/teacher directory with prefab-based list rendering, live reactive search, and LINQ sorting on uGUI + TextMeshPro.
 </details>
 
 ---
@@ -186,7 +217,14 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 
 ---
 
+
+
+
 <p align="center">
   <b>Thanks for visiting!</b><br />
-  Feel free to <a href="mailto:shayanamz.7687@gmail.com">reach out</a> about M.Sc. thesis supervision, research collaborations, or projects at the intersection of AI and reliable systems.
+  Feel free to reach out about M.Sc. thesis supervision, research collaborations, or projects at the intersection of AI and reliable systems.
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0F172A&height=100&section=footer" alt="Decorative footer" width="100%" />
 </p>

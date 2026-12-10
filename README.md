@@ -55,7 +55,7 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
   <tr>
     <td width="50%" valign="top">
       <h3>🧠 Artificial Intelligence & ML</h3>
-      <p>Large Language Models, Agentic AI, NLP, multimodal and trustworthy AI, deep learning, reinforcement learning, and intelligent decision systems.</p>
+      <p>Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Natural Language Processing (NLP), Multimodal &amp; Medical AI, Deep Learning, and Explainable &amp; Trustworthy AI.</p>
       <p><b>Selected work:</b><br />
         <a href="https://github.com/Shayan-Amz/MedVision">MedVision</a> ·
         <a href="https://github.com/Shayan-Amz/Real-Estate-File-Manager-Project">Amlak-e-Man</a> ·
@@ -114,7 +114,7 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 <sub>**Stack:** PyTorch · QLoRA/PEFT · Qwen2.5-7B · DenseNet-121 · ConvNeXt-Small · PSPNet · FAISS · FastAPI · n8n</sub>
 
 - **Thoracic vision ensemble:** Patient-disjoint NIH ChestX-ray14 split (69k train / 8.6k val / 25,596 test across 2,797 unique patients, 0 overlap), achieving **0.8213 Mean AUROC** (95% cluster bootstrap CI `[0.8151, 0.8267]`; best on 14/14 classes).
-- **Clinical LLM & RAG:** Dual-LoRA 4-bit NF4 Qwen2.5-7B achieved **78.50%** Fair Logit accuracy on held-out PubMedQA (*p* = 1.29×10⁻¹⁴ vs. 39.50% base), **64.80%** on MedMCQA with 175k-passage FAISS + Cross-Encoder Train-Bank RAG, and **79.32%** Micro-F1 on IU-Xray.
+- **Clinical LLM & RAG:** Dual-LoRA 4-bit NF4 Qwen2.5-7B achieved **78.50%** Fair Logit accuracy on held-out PubMedQA (`n = 200`; Exact McNemar *p* = 1.29×10⁻¹⁴ vs. 39.50% base), **64.80%** on MedMCQA with 175k-passage FAISS + Cross-Encoder Train-Bank RAG, and **79.32%** Micro-F1 on IU-Xray.
 - **Single-GPU system:** Runs 4 GPU-resident models + Dual-LoRA concurrently in **6.52 GB VRAM** (**2.53 s** latency), with lung-gated Grad-CAM++, OOD filtering, SQLite DPO vault, and a Lexical Clinical Safety Filter. On **238 frontal IU-Xray studies**, the external frozen vision ensemble achieved **0.7408 abnormal-vs.-normal AUROC**, and the pipeline exhibited **0/238 observed lexical contradictions**.
 
 ### 🏢 [Intelligent Real-Estate CRM — Amlak-e-Man](https://github.com/Shayan-Amz/Real-Estate-File-Manager-Project)
@@ -184,7 +184,7 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 **B.Sc. in Computer Engineering (Software Engineering Specialization)**  
 *Semnan University, Faculty of Electrical and Computer Engineering — Semnan, Iran* · **Sep 2022 – Sep 2026**
 
-- 📊 **Academic standing:** Cumulative GPA: **15.77 / 20.00** · Last 2 Years GPA: **16.93 / 20.00** · Final Year GPA: **17.03 / 20.00**
+- 📊 **Academic standing:** Last 2 Years GPA: **16.93 / 20.00** · Final Year GPA: **17.03 / 20.00**
 - 📝 **B.Sc. thesis:** *Design & Implementation of an Intelligent Real Estate Management System* (**19.50 / 20.00**, Advisor: Dr. Morteza Dorrigiv)
 - 📚 **Selected core coursework:** Programming Languages Design (`19.50`), Software Engineering (`19.25`), Operating Systems (`19.00`), Web Programming (`18.50`), Digital Systems Design (`18.38`), Linear Algebra (`18.00`), Data Structures & Algorithms (`17.50`), Compiler Design (`17.50`), Artificial Intelligence (`17.25`), Discrete Mathematics (`17.25`)
 
@@ -202,17 +202,16 @@ I hold a **B.Sc. in Computer Engineering (Software Engineering Specialization)**
 *Semnan, Iran · Jul 2025 – Dec 2025 (Part-Time)*
 
 - **Reusable League & Progression Module:** Architected a decoupled, cross-title League & Competitive Ranking module in Unity (C#), supporting tiered divisions, seasonal leaderboards, promotion/relegation rules, and automated reward distribution.
-- **Data-Driven Content Pipelines:** Designed structured metadata schemas, level serialization pipelines, and weekly content-update configurations for live commercial Android titles, including the **500K+ download *Jadvalestan*** crossword series and **10,000+ level *Tile Match***.
-- **Gameplay Logic & ECS:** Engineered core gameplay state machines with **Entitas ECS** — deterministic movement/capture rules, real-time sync, and offline heuristic AI for *Ludo Club*, plus multi-layer tile-occlusion and 3-match tray logic for *Tile Match*.
+- **Cross-Title Development:** Contributed to live Android games through structured content pipelines, level serialization, gameplay state machines, and ECS-based gameplay systems; selected title-specific contributions are summarized below.
 - **UI & Performance Engineering:** Built responsive 2D UI layouts, custom Persian virtual keyboards, and zoom/pan grids in Unity uGUI/URP 2D with memory pooling for stable Android frame times.
 
 **Selected Game Contributions**
 
 | Game | Technical Contributions |
 | :--- | :--- |
-| *Jadvalestan* | Metadata schemas, level serialization, and weekly content-update pipelines. |
-| *Tile Match* | Content pipelines, multi-layer tile-occlusion, and 3-match tray logic. |
-| *Ludo Club* | Entitas ECS gameplay state machines, deterministic movement/capture rules, real-time synchronization, and offline heuristic AI. |
+| [*Jadvalestan*](https://play.google.com/store/apps/details?id=ir.sinsin.CrossWord) (**500K+ downloads**) | Metadata schemas, level serialization, and weekly content-update pipelines. |
+| [*Tile Match*](https://play.google.com/store/apps/details?id=com.sinsin.tilematch) (**10,000+ levels**) | Content pipelines, multi-layer tile-occlusion, and 3-match tray logic. |
+| [*Ludo Club*](https://play.google.com/store/apps/details?id=com.sinsin.MenschClub) | Entitas ECS gameplay state machines, deterministic movement/capture rules, real-time synchronization, and offline heuristic AI. |
 
 ---
 
